@@ -1,0 +1,9 @@
+﻿@{
+    ViewData["Title"] = "Weer";
+}
+
+@model KortenBroeken.Models.WeerViewModel
+
+<h2>Weer</h2>
+<p>@Model.Message</p>
+<img src="@Model.ImageUrl" alt="@Model.ImageUrl.ToString()" style="max-width:300px;" />
